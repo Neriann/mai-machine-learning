@@ -1,1 +1,8 @@
-**__pycache__**
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+catboost_info/
+lab2/tmp/
+.mypy_cache/
+.ruff_cache/
+
